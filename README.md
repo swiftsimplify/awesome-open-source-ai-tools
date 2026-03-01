@@ -312,6 +312,7 @@ _AI tools to assist with programming, code generation, and development._
 - **[superlinked/superlinked](https://github.com/superlinked/superlinked)** ⭐ 1,257 - Superlinked is a Python framework for AI Engineers building high-performance search & recommendation applications tha...
 - **[milvus-io/pymilvus](https://github.com/milvus-io/pymilvus)** ⭐ 1,225 - Python SDK for Milvus Vector Database
 - **[kantord/SeaGOAT](https://github.com/kantord/SeaGOAT)** ⭐ 1,169 - local-first semantic code search engine
+- **[daxaur/openpaw](https://github.com/daxaur/openpaw)** - Open-source CLI tool (`npx pawmode`) that turns Claude Code into a personal assistant with 38 skills (Telegram, Discord, Obsidian, daily briefings, and more). No daemon, no cloud, MIT licensed.
 
 ## Developer Tools & Infrastructure
 
