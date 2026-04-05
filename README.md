@@ -605,6 +605,7 @@ _AI tools for music generation, audio processing, and sound creation._
 - **[riffusion/riffusion-app-hobby](https://github.com/riffusion/riffusion-app-hobby)** ⭐ 2,663 - Stable diffusion for real-time music generation (web app)
 - **[AJaySi/AI-Writer](https://github.com/AJaySi/AI-Writer)** ⭐ 502 - 🚀 ALwrity - AI-Powered Content Creation & SEO Platform. Generate blogs, social media content, and marketing copy with...
 - **[VinAIResearch/WaveDiff](https://github.com/VinAIResearch/WaveDiff)** ⭐ 421 - Official Pytorch Implementation of the paper: Wavelet Diffusion Models are fast and scalable Image Generators (CVPR'23)
+- **[voicetoinstrument.com](https://voicetoinstrument.com)** ⭐ - Convert voice recordings into instrumental tracks using AI for music production.
 
 ## Other AI Tools
 
