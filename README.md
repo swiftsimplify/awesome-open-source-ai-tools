@@ -582,6 +582,8 @@ _AI-powered marketing tools, analytics, and advertising solutions._
 - **[nautechsystems/nautilus_trader](https://github.com/nautechsystems/nautilus_trader)** ⭐ 9,747 - A high-performance algorithmic trading platform and event-driven backtester
 - **[tensorzero/tensorzero](https://github.com/tensorzero/tensorzero)** ⭐ 8,586 - TensorZero is an open-source stack for industrial-grade LLM applications. It unifies an LLM gateway, observability, o...
 - **[krishnaik06/Roadmap-To-Learn-Generative-AI-In-2024](https://github.com/krishnaik06/Roadmap-To-Learn-Generative-AI-In-2024)** ⭐ 4,167 - No description available
+- **[nowork-studio/toprank](https://github.com/nowork-studio/toprank)** — Open-source Claude Code plugin providing 9 SEO and Google Ads skills — connects Google Search Console, PageSpeed Insights, and the Google Ads API
+
 
 ## Music & Audio
 
