@@ -41,6 +41,7 @@ _AI solutions for business processes, workflow optimization, and productivity._
 _Conversational AI and intelligent assistance systems._
 
 - **[Significant-Gravitas/AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** ⭐ 176,959 - AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so ...
+[Auferet](https://auferet.com) - AI game master with persistent memory for your characters and uploaded lore; solo or multiplayer, with 5e and Pathfinder 2e modes.
 - **[f/awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts)** ⭐ 130,687 - This repo includes ChatGPT prompt curation to use ChatGPT and other LLM tools better.
 - **[langchain-ai/langchain](https://github.com/langchain-ai/langchain)** ⭐ 111,570 - 🦜🔗 Build context-aware reasoning applications
 - **[langflow-ai/langflow](https://github.com/langflow-ai/langflow)** ⭐ 86,364 - Langflow is a powerful tool for building and deploying AI-powered agents and workflows.
