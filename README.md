@@ -321,6 +321,7 @@ _Infrastructure, development tools, and platform services for AI._
 - **[jina-ai/serve](https://github.com/jina-ai/serve)** ⭐ 21,653 - ☁️ Build multimodal AI applications with cloud-native stack
 - **[andrewyng/aisuite](https://github.com/andrewyng/aisuite)** ⭐ 12,245 - Simple, unified interface to multiple Generative AI providers
 - **[Mooler0410/LLMsPracticalGuide](https://github.com/Mooler0410/LLMsPracticalGuide)** ⭐ 9,981 - A curated list of practical guide resources of LLMs (LLMs Tree, Examples, Papers)
+- **[doublewordai/control-layer](https://github.com/doublewordai/control-layer)** ⭐ 85 - The world's fastest AI model gateway (450x less overhead than LiteLLM), providing unified access to LLMs across endpoints behind a single authentication layer with API key generation, user management, and request logging
 
 ## Education & Translation
 
