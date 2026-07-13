@@ -265,6 +265,7 @@
 - **[Mintplex-Labs/vector-admin](https://github.com/Mintplex-Labs/vector-admin)** ⭐ 1,965 - 向量数据库管理的通用工具套件。管理 Pinecone、Chroma、Qdrant、Weaviate 等
 - **[dingodb/dingo](https://github.com/dingodb/dingo)** ⭐ 1,600 - 支持使用统一 SQL（MySQL 兼容）对结构化和非结构化数据进行向量查询的多模态向量数据库
 - **[juji-io/datalevin](https://github.com/juji-io/datalevin)** ⭐ 1,277 - 简单、快速且多功能的 Datalog 数据库
+- **[Ducksss/codex-profiles](https://github.com/Ducksss/codex-profiles)** ⭐ 52 - 无依赖的 Bash 工具，用于切换命名的 OpenAI Codex CLI 配置，并启动具有独立本地状态的 ChatGPT 桌面窗口。
 
 ## 视频与动画
 
