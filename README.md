@@ -823,6 +823,7 @@ _Advanced AI systems for voice cloning, synthesis, and conversion._
 
 _AI-powered tools for content creation, text generation, and language processing._
 
+- **[lynote-ai/humanize-text](https://github.com/lynote-ai/humanize-text)** ⭐ 1,500+ - MIT-licensed Python toolkit with four reference text-humanization methods and a configurable multi-engine rewriting pipeline.
 - **[xtekky/gpt4free](https://github.com/xtekky/gpt4free)** ⭐ 64,645 - The official gpt4free repository | various collection of powerful language models | o4, o3 and deepseek r1, gpt-4.1, ...
 - **[dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide)** ⭐ 59,501 - 🐙 Guides, papers, lecture, notebooks and resources for prompt engineering
 - **[mlabonne/llm-course](https://github.com/mlabonne/llm-course)** ⭐ 57,429 - Course to get into Large Language Models (LLMs) with roadmaps and Colab notebooks.
