@@ -809,6 +809,7 @@ _AI applications for video creation, editing, and animation._
 - **[universome/stylegan-v](https://github.com/universome/stylegan-v)** ⭐ 378 - [CVPR 2022] StyleGAN-V: A Continuous Video Generator with the Price, Image Quality and Perks of StyleGAN2
 - **[Jasonnor/th-music-video-generator](https://github.com/Jasonnor/th-music-video-generator)** ⭐ 278 - Touhou Project random music video generator/player, crawling image and video from websites to generate MV.
 - **[snap-research/MoCoGAN-HD](https://github.com/snap-research/MoCoGAN-HD)** ⭐ 245 - [ICLR 2021 Spotlight] A Good Image Generator Is What You Need for High-Resolution Video Synthesis
+- **[grayhatdevelopers/vidxp](https://github.com/grayhatdevelopers/vidxp)** ⭐ 10 - VidXP (Video eXPlain) is a local-first video search engine that enables natural language search for dialogue, scenes, and faces, making your entire video library searchable for AI agents.
 
 ## Voice Generation & Conversion
 
