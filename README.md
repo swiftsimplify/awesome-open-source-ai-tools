@@ -8,7 +8,7 @@ This list focuses on open source AI tools that developers can use, modify, and c
 
 ## Contents
 
-- [Business Management](#business-management) (6 tools)
+- [Business Management](#business-management) (7 tools)
 - [Chatbots & Virtual Companions](#chatbots--virtual-companions) (149 tools)
 - [Coding & Development](#coding--development) (106 tools)
 - [Developer Tools & Infrastructure](#developer-tools--infrastructure) (4 tools)
@@ -35,6 +35,7 @@ _AI solutions for business processes, workflow optimization, and productivity._
 - **[spencermountain/compromise](https://github.com/spencermountain/compromise)** ⭐ 11,793 - modest natural-language processing
 - **[nerfstudio-project/nerfstudio](https://github.com/nerfstudio-project/nerfstudio)** ⭐ 10,423 - A collaboration friendly studio for NeRFs
 - **[llm-workflow-engine/llm-workflow-engine](https://github.com/llm-workflow-engine/llm-workflow-engine)** ⭐ 3,707 - Power CLI and Workflow manager for LLMs (core package)
+- **[Orkas-AI/Orkas](https://github.com/Orkas-AI/Orkas)** ⭐ 1,174 - Open-source, local-first desktop AI workforce coordinated by a Commander through one chat.
 
 ## Chatbots & Virtual Companions
 
