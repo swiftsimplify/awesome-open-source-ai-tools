@@ -8,6 +8,8 @@ This list focuses on open source AI tools that developers can use, modify, and c
 
 ## Contents
 
+- [Clickyy](https://github.com/jayamitkatariya/clickyyy) - Shake your cursor to summon an AI agent that sees your screen and clicks, types, drags, and acts for you on macOS. Open-source, MIT.
+
 - [Business Management](#business-management) (6 tools)
 - [Chatbots & Virtual Companions](#chatbots--virtual-companions) (149 tools)
 - [Coding & Development](#coding--development) (106 tools)
