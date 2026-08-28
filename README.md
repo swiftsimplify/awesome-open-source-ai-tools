@@ -320,6 +320,7 @@ _Infrastructure, development tools, and platform services for AI._
 - **[CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio)** ⭐ 30,129 - 🍒 Cherry Studio is a desktop client that supports for multiple LLM providers.
 - **[jina-ai/serve](https://github.com/jina-ai/serve)** ⭐ 21,653 - ☁️ Build multimodal AI applications with cloud-native stack
 - **[andrewyng/aisuite](https://github.com/andrewyng/aisuite)** ⭐ 12,245 - Simple, unified interface to multiple Generative AI providers
+- **[sandbaseai/cli](https://github.com/sandbaseai/cli)** ⭐ 66 - Open-source command-line tool and local MCP bridge for accessing 2,000+ AI models and APIs through one interface.
 - **[Mooler0410/LLMsPracticalGuide](https://github.com/Mooler0410/LLMsPracticalGuide)** ⭐ 9,981 - A curated list of practical guide resources of LLMs (LLMs Tree, Examples, Papers)
 
 ## Education & Translation
