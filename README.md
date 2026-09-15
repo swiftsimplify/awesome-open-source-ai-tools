@@ -809,6 +809,7 @@ _AI applications for video creation, editing, and animation._
 - **[universome/stylegan-v](https://github.com/universome/stylegan-v)** ⭐ 378 - [CVPR 2022] StyleGAN-V: A Continuous Video Generator with the Price, Image Quality and Perks of StyleGAN2
 - **[Jasonnor/th-music-video-generator](https://github.com/Jasonnor/th-music-video-generator)** ⭐ 278 - Touhou Project random music video generator/player, crawling image and video from websites to generate MV.
 - **[snap-research/MoCoGAN-HD](https://github.com/snap-research/MoCoGAN-HD)** ⭐ 245 - [ICLR 2021 Spotlight] A Good Image Generator Is What You Need for High-Resolution Video Synthesis
+- **[Orkas-AI/Orkas-VideoStudio](https://github.com/Orkas-AI/Orkas-VideoStudio)** ⭐ 486 - MIT-licensed, local-first CLI and MCP toolkit for coding agents to compose and edit videos from editable plan.json timelines.
 
 ## Voice Generation & Conversion
 
