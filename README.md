@@ -810,6 +810,8 @@ _AI applications for video creation, editing, and animation._
 - **[Jasonnor/th-music-video-generator](https://github.com/Jasonnor/th-music-video-generator)** ⭐ 278 - Touhou Project random music video generator/player, crawling image and video from websites to generate MV.
 - **[snap-research/MoCoGAN-HD](https://github.com/snap-research/MoCoGAN-HD)** ⭐ 245 - [ICLR 2021 Spotlight] A Good Image Generator Is What You Need for High-Resolution Video Synthesis
 
+
+- **[ViralForge](https://github.com/fendouai/ViralForge)** ⭐ 569 - Local short-video structure analysis and editable VFML project exports through CLI and MCP.
 ## Voice Generation & Conversion
 
 _Advanced AI systems for voice cloning, synthesis, and conversion._
