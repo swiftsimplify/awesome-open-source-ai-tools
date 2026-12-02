@@ -333,6 +333,8 @@ _Educational AI tools, learning platforms, and translation services._
 - **[reorproject/reor](https://github.com/reorproject/reor)** ⭐ 8,093 - Private & local AI personal knowledge management app for high entropy people.
 - **[amitness/learning](https://github.com/amitness/learning)** ⭐ 6,587 - A log of things I'm learning
 
+
+- **[Whiteboard AI Tutor](https://github.com/molly554/whiteboard-ai-tutor)** ⭐ 588 - Structured whiteboard drawing instructions, recorded lesson playback, and model-comparison benchmarks; new lessons require API keys.
 ## Gaming & Entertainment
 
 _AI-powered games, entertainment, and interactive applications._
