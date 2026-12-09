@@ -311,7 +311,9 @@ _AI tools to assist with programming, code generation, and development._
 - **[firebase/genkit](https://github.com/firebase/genkit)** ⭐ 2,579 - An open source framework for building AI-powered apps with familiar code-centric patterns. Genkit makes it easy to de...
 - **[superlinked/superlinked](https://github.com/superlinked/superlinked)** ⭐ 1,257 - Superlinked is a Python framework for AI Engineers building high-performance search & recommendation applications tha...
 - **[milvus-io/pymilvus](https://github.com/milvus-io/pymilvus)** ⭐ 1,225 - Python SDK for Milvus Vector Database
+
 - **[kantord/SeaGOAT](https://github.com/kantord/SeaGOAT)** ⭐ 1,169 - local-first semantic code search engine
+- **[ProPR](https://github.com/integry/propr)** ⭐ 52 - Runs coding agents in parallel in separate Docker containers and Git worktrees, turning labeled GitHub issues into reviewable pull requests.
 
 ## Developer Tools & Infrastructure
 
