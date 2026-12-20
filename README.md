@@ -321,6 +321,7 @@ _Infrastructure, development tools, and platform services for AI._
 - **[jina-ai/serve](https://github.com/jina-ai/serve)** ⭐ 21,653 - ☁️ Build multimodal AI applications with cloud-native stack
 - **[andrewyng/aisuite](https://github.com/andrewyng/aisuite)** ⭐ 12,245 - Simple, unified interface to multiple Generative AI providers
 - **[Mooler0410/LLMsPracticalGuide](https://github.com/Mooler0410/LLMsPracticalGuide)** ⭐ 9,981 - A curated list of practical guide resources of LLMs (LLMs Tree, Examples, Papers)
+- **[ai-dashboad/ai-panel](https://github.com/ai-dashboad/ai-panel)** ⭐ 51 - MIT-licensed self-hosted AI API gateway and token relay written in Go (Kratos) and React, with OpenAI and Anthropic compatibility, upstream key-pool failover, RPM/TPM rate limits, and prepaid usage billing.
 
 ## Education & Translation
 
