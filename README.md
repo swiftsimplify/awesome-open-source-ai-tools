@@ -333,6 +333,8 @@ _Educational AI tools, learning platforms, and translation services._
 - **[reorproject/reor](https://github.com/reorproject/reor)** ⭐ 8,093 - Private & local AI personal knowledge management app for high entropy people.
 - **[amitness/learning](https://github.com/amitness/learning)** ⭐ 6,587 - A log of things I'm learning
 
+
+- **[Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent)** ⭐ 514 - Tutor skill with table-driven permissions, source-grounded study paths and scripted behavior checks; own-material generation requires API keys.
 ## Gaming & Entertainment
 
 _AI-powered games, entertainment, and interactive applications._
